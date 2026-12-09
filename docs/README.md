@@ -13,3 +13,7 @@
 | [test.md](./test.md) | `test/` | **단위 테스트** — 패키지·인프라·참조 구현 검증 |
 
 운영·SLO·보안 요약은 루트의 **[`PLAYBOOK.md`](../PLAYBOOK.md)** 를 함께 보시면 좋습니다.
+
+## 커뮤니티 연동 가이드
+
+[EXAONE 설치·연동 가이드](https://ykoh42.github.io/exaone-integrations/)는 커뮤니티가 관리하는 자료입니다. 호스팅된 K-EXAONE을 OpenCode에 연결하거나 LangChain·Strands에서 도구 호출 예제를 실행하는 방법을 한국어와 영어로 안내합니다.
